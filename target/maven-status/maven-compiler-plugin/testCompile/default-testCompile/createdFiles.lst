@@ -1,0 +1,4 @@
+examples\ExamplesTest.class
+examples\users\UsersRunner.class
+examples\CRUD\crudRunner.class
+examples\Tools\AgeGen.class

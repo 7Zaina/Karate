@@ -1,0 +1,1206 @@
+09:59:24.715 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+09:59:29.217 [main] INFO  com.intuit.karate - karate.env system property was: null 
+09:59:29.435 [main] ERROR com.intuit.karate - classpath:examples/CRUD/crud.feature:7
+* def faker = Java.type('com.github.javafaker.Faker') * def fakerObject = new faker()
+js failed:
+>>>>
+01: Java.type('com.github.javafaker.Faker') * def fakerObject = new faker()
+<<<<
+org.graalvm.polyglot.PolyglotException: SyntaxError: Unnamed:1:46 Expected ; but found fakerObject
+Java.type('com.github.javafaker.Faker') * def fakerObject = new faker()
+                                              ^
+
+- org.graalvm.polyglot.Context.eval(Context.java:428)
+- com.intuit.karate.graal.JsEngine.evalForValue(JsEngine.java:169)
+- com.intuit.karate.graal.JsEngine.eval(JsEngine.java:165)
+- com.intuit.karate.core.ScenarioEngine.evalJs(ScenarioEngine.java:1252)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2204)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2123)
+- com.intuit.karate.core.ScenarioEngine.evalAndCastTo(ScenarioEngine.java:1317)
+
+classpath:examples/CRUD/crud.feature:7
+10:01:40.827 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:01:44.732 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:01:45.523 [main] INFO  com.intuit.karate - [print] {
+  "name": "Theodore",
+  "age": 52
+}
+ 
+10:01:46.427 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18000/employees
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 28
+1 > Host: infra.efi-academy.com:18000
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Theodore","age":52}
+
+10:01:47.651 [main] DEBUG com.intuit.karate - response time in milliseconds: 1190
+1 < 200
+1 < date: Thu, 27 Nov 2025 09:01:47 GMT
+1 < server: uvicorn
+1 < content-length: 37
+1 < content-type: application/json
+{"name":"Theodore","age":52,"id":654}
+
+10:01:47.666 [main] INFO  com.intuit.karate - [print] ID = 654 
+10:01:47.694 [main] DEBUG com.intuit.karate - request:
+2 > GET http://infra.efi-academy.com:18000/employees/654
+2 > Host: infra.efi-academy.com:18000
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:01:48.698 [main] DEBUG com.intuit.karate - response time in milliseconds: 1003
+2 < 200
+2 < date: Thu, 27 Nov 2025 09:01:48 GMT
+2 < server: uvicorn
+2 < content-length: 37
+2 < content-type: application/json
+{"name":"Theodore","age":52,"id":654}
+
+10:01:48.714 [main] DEBUG com.intuit.karate - request:
+3 > PUT http://infra.efi-academy.com:18000/employees/654
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 10
+3 > Host: infra.efi-academy.com:18000
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"age":46}
+
+10:01:49.190 [main] DEBUG com.intuit.karate - response time in milliseconds: 475
+3 < 422
+3 < date: Thu, 27 Nov 2025 09:01:48 GMT
+3 < server: uvicorn
+3 < content-length: 95
+3 < content-type: application/json
+{"detail":[{"type":"missing","loc":["body","name"],"msg":"Field required","input":{"age":46}}]}
+
+10:01:49.200 [main] ERROR com.intuit.karate - classpath:examples/CRUD/crud.feature:40
+Then status 404   # sel
+status code was: 422, expected: 404, response time in milliseconds: 475, url: http://infra.efi-academy.com:18000/employees/654, response: 
+{"detail":[{"type":"missing","loc":["body","name"],"msg":"Field required","input":{"age":46}}]}
+classpath:examples/CRUD/crud.feature:40
+10:14:52.506 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:14:57.393 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:14:57.648 [main] ERROR com.intuit.karate - classpath:examples/CRUD/crud.feature:7
+* def faker = Java.type('com.github.javafaker.Faker') * def fakerObject = new faker()
+js failed:
+>>>>
+01: Java.type('com.github.javafaker.Faker') * def fakerObject = new faker()
+<<<<
+org.graalvm.polyglot.PolyglotException: SyntaxError: Unnamed:1:46 Expected ; but found fakerObject
+Java.type('com.github.javafaker.Faker') * def fakerObject = new faker()
+                                              ^
+
+- org.graalvm.polyglot.Context.eval(Context.java:428)
+- com.intuit.karate.graal.JsEngine.evalForValue(JsEngine.java:169)
+- com.intuit.karate.graal.JsEngine.eval(JsEngine.java:165)
+- com.intuit.karate.core.ScenarioEngine.evalJs(ScenarioEngine.java:1252)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2204)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2123)
+- com.intuit.karate.core.ScenarioEngine.evalAndCastTo(ScenarioEngine.java:1317)
+
+classpath:examples/CRUD/crud.feature:7
+10:17:35.563 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:17:40.216 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:17:41.138 [main] INFO  com.intuit.karate - [print] Bernie 
+10:17:41.141 [main] INFO  com.intuit.karate - [print] 35 
+10:17:41.183 [main] ERROR com.intuit.karate - classpath:examples/CRUD/crud.feature:16
+And request empl //on envoie la requete avec le body
+js failed:
+>>>>
+01: empl //on envoie la requete avec le body
+<<<<
+org.graalvm.polyglot.PolyglotException: ReferenceError: "empl" is not defined
+- <js>.:program(Unnamed:1)
+
+classpath:examples/CRUD/crud.feature:16
+10:19:01.327 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:19:05.593 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:19:06.764 [main] INFO  com.intuit.karate - [print] Sergio 
+10:19:06.769 [main] INFO  com.intuit.karate - [print] 25 
+10:19:07.896 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18000/employees
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 26
+1 > Host: infra.efi-academy.com:18000
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Sergio","age":25}
+
+10:19:08.492 [main] DEBUG com.intuit.karate - response time in milliseconds: 588
+1 < 200
+1 < date: Thu, 27 Nov 2025 09:19:08 GMT
+1 < server: uvicorn
+1 < content-length: 35
+1 < content-type: application/json
+{"name":"Sergio","age":25,"id":656}
+
+10:19:08.537 [main] DEBUG com.intuit.karate - request:
+2 > GET http://infra.efi-academy.com:18000/employees/656
+2 > Host: infra.efi-academy.com:18000
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:19:08.994 [main] DEBUG com.intuit.karate - response time in milliseconds: 455
+2 < 200
+2 < date: Thu, 27 Nov 2025 09:19:09 GMT
+2 < server: uvicorn
+2 < content-length: 35
+2 < content-type: application/json
+{"name":"Sergio","age":25,"id":656}
+
+10:19:09.030 [main] ERROR com.intuit.karate - classpath:examples/CRUD/crud.feature:27
+And updatedEmp.name = fn
+js failed:
+>>>>
+01: updatedEmp.name = fn
+<<<<
+org.graalvm.polyglot.PolyglotException: ReferenceError: "updatedEmp" is not defined
+- <js>.:program(Unnamed:1)
+
+classpath:examples/CRUD/crud.feature:27
+10:20:05.283 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:20:10.290 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:20:11.344 [main] INFO  com.intuit.karate - [print] Cody 
+10:20:11.350 [main] INFO  com.intuit.karate - [print] 56 
+10:20:12.554 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18000/employees
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 24
+1 > Host: infra.efi-academy.com:18000
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Cody","age":56}
+
+10:20:12.953 [main] DEBUG com.intuit.karate - response time in milliseconds: 394
+1 < 200
+1 < date: Thu, 27 Nov 2025 09:20:13 GMT
+1 < server: uvicorn
+1 < content-length: 33
+1 < content-type: application/json
+{"name":"Cody","age":56,"id":657}
+
+10:20:12.988 [main] DEBUG com.intuit.karate - request:
+2 > GET http://infra.efi-academy.com:18000/employees/657
+2 > Host: infra.efi-academy.com:18000
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:20:13.222 [main] DEBUG com.intuit.karate - response time in milliseconds: 232
+2 < 200
+2 < date: Thu, 27 Nov 2025 09:20:13 GMT
+2 < server: uvicorn
+2 < content-length: 33
+2 < content-type: application/json
+{"name":"Cody","age":56,"id":657}
+
+10:20:13.246 [main] INFO  com.intuit.karate - [print] Cody 
+10:20:13.251 [main] INFO  com.intuit.karate - [print] 46 
+10:20:13.257 [main] DEBUG com.intuit.karate - request:
+3 > PUT http://infra.efi-academy.com:18000/employees/657
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 24
+3 > Host: infra.efi-academy.com:18000
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Cody","age":46}
+
+10:20:13.489 [main] DEBUG com.intuit.karate - response time in milliseconds: 231
+3 < 200
+3 < date: Thu, 27 Nov 2025 09:20:13 GMT
+3 < server: uvicorn
+3 < content-length: 33
+3 < content-type: application/json
+{"name":"Cody","age":46,"id":657}
+
+10:20:13.500 [main] DEBUG com.intuit.karate - request:
+4 > GET http://infra.efi-academy.com:18000/employees/657
+4 > Host: infra.efi-academy.com:18000
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+4 > Accept-Encoding: gzip,deflate
+
+
+10:20:13.900 [main] DEBUG com.intuit.karate - response time in milliseconds: 398
+4 < 200
+4 < date: Thu, 27 Nov 2025 09:20:14 GMT
+4 < server: uvicorn
+4 < content-length: 33
+4 < content-type: application/json
+{"name":"Cody","age":46,"id":657}
+
+10:20:13.908 [main] DEBUG com.intuit.karate - request:
+5 > DELETE http://infra.efi-academy.com:18000/employees/657
+5 > Host: infra.efi-academy.com:18000
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+5 > Accept-Encoding: gzip,deflate
+
+
+10:20:14.145 [main] DEBUG com.intuit.karate - response time in milliseconds: 237
+5 < 200
+5 < date: Thu, 27 Nov 2025 09:20:14 GMT
+5 < server: uvicorn
+5 < content-length: 43
+5 < content-type: application/json
+{"message":"Employee deleted successfully"}
+
+10:20:14.157 [main] ERROR com.intuit.karate - classpath:examples/CRUD/crud.feature:43
+Then status 405
+status code was: 200, expected: 405, response time in milliseconds: 237, url: http://infra.efi-academy.com:18000/employees/657, response: 
+{"message":"Employee deleted successfully"}
+classpath:examples/CRUD/crud.feature:43
+10:21:31.013 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:21:35.263 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:21:36.174 [main] INFO  com.intuit.karate - [print] Rudolf 
+10:21:36.177 [main] INFO  com.intuit.karate - [print] 49 
+10:21:37.298 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18000/employees
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 26
+1 > Host: infra.efi-academy.com:18000
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Rudolf","age":49}
+
+10:21:38.378 [main] DEBUG com.intuit.karate - response time in milliseconds: 1070
+1 < 200
+1 < date: Thu, 27 Nov 2025 09:21:38 GMT
+1 < server: uvicorn
+1 < content-length: 35
+1 < content-type: application/json
+{"name":"Rudolf","age":49,"id":658}
+
+10:21:38.409 [main] DEBUG com.intuit.karate - request:
+2 > GET http://infra.efi-academy.com:18000/employees/658
+2 > Host: infra.efi-academy.com:18000
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:21:38.862 [main] DEBUG com.intuit.karate - response time in milliseconds: 453
+2 < 200
+2 < date: Thu, 27 Nov 2025 09:21:38 GMT
+2 < server: uvicorn
+2 < content-length: 35
+2 < content-type: application/json
+{"name":"Rudolf","age":49,"id":658}
+
+10:21:38.883 [main] INFO  com.intuit.karate - [print] Rudolf 
+10:21:38.886 [main] INFO  com.intuit.karate - [print] 25 
+10:21:38.891 [main] DEBUG com.intuit.karate - request:
+3 > PUT http://infra.efi-academy.com:18000/employees/658
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 26
+3 > Host: infra.efi-academy.com:18000
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Rudolf","age":25}
+
+10:21:39.215 [main] DEBUG com.intuit.karate - response time in milliseconds: 322
+3 < 200
+3 < date: Thu, 27 Nov 2025 09:21:39 GMT
+3 < server: uvicorn
+3 < content-length: 35
+3 < content-type: application/json
+{"name":"Rudolf","age":25,"id":658}
+
+10:21:39.222 [main] DEBUG com.intuit.karate - request:
+4 > GET http://infra.efi-academy.com:18000/employees/658
+4 > Host: infra.efi-academy.com:18000
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+4 > Accept-Encoding: gzip,deflate
+
+
+10:21:39.462 [main] DEBUG com.intuit.karate - response time in milliseconds: 239
+4 < 200
+4 < date: Thu, 27 Nov 2025 09:21:39 GMT
+4 < server: uvicorn
+4 < content-length: 35
+4 < content-type: application/json
+{"name":"Rudolf","age":25,"id":658}
+
+10:21:39.468 [main] DEBUG com.intuit.karate - request:
+5 > DELETE http://infra.efi-academy.com:18000/employees/658
+5 > Host: infra.efi-academy.com:18000
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+5 > Accept-Encoding: gzip,deflate
+
+
+10:21:39.716 [main] DEBUG com.intuit.karate - response time in milliseconds: 246
+5 < 200
+5 < date: Thu, 27 Nov 2025 09:21:39 GMT
+5 < server: uvicorn
+5 < content-length: 43
+5 < content-type: application/json
+{"message":"Employee deleted successfully"}
+
+10:21:39.721 [main] DEBUG com.intuit.karate - request:
+6 > GET http://infra.efi-academy.com:18000/employees/658
+6 > Host: infra.efi-academy.com:18000
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+6 > Accept-Encoding: gzip,deflate
+
+
+10:21:39.971 [main] DEBUG com.intuit.karate - response time in milliseconds: 248
+6 < 200
+6 < date: Thu, 27 Nov 2025 09:21:40 GMT
+6 < server: uvicorn
+6 < content-length: 35
+6 < content-type: application/json
+{"name":"Rudolf","age":25,"id":658}
+
+10:21:39.979 [main] ERROR com.intuit.karate - classpath:examples/CRUD/crud.feature:47
+Then status 404
+status code was: 200, expected: 404, response time in milliseconds: 248, url: http://infra.efi-academy.com:18000/employees/658, response: 
+{"name":"Rudolf","age":25,"id":658}
+classpath:examples/CRUD/crud.feature:47
+10:22:20.076 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:22:23.798 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:22:25.027 [main] INFO  com.intuit.karate - [print] Yaeko 
+10:22:25.031 [main] INFO  com.intuit.karate - [print] 42 
+10:22:26.212 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18000/employees
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 25
+1 > Host: infra.efi-academy.com:18000
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Yaeko","age":42}
+
+10:22:26.657 [main] DEBUG com.intuit.karate - response time in milliseconds: 439
+1 < 200
+1 < date: Thu, 27 Nov 2025 09:22:26 GMT
+1 < server: uvicorn
+1 < content-length: 34
+1 < content-type: application/json
+{"name":"Yaeko","age":42,"id":659}
+
+10:22:26.714 [main] DEBUG com.intuit.karate - request:
+2 > GET http://infra.efi-academy.com:18000/employees/659
+2 > Host: infra.efi-academy.com:18000
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:22:27.111 [main] DEBUG com.intuit.karate - response time in milliseconds: 396
+2 < 200
+2 < date: Thu, 27 Nov 2025 09:22:27 GMT
+2 < server: uvicorn
+2 < content-length: 34
+2 < content-type: application/json
+{"name":"Yaeko","age":42,"id":659}
+
+10:22:27.147 [main] INFO  com.intuit.karate - [print] Yaeko 
+10:22:27.150 [main] INFO  com.intuit.karate - [print] 41 
+10:22:27.155 [main] DEBUG com.intuit.karate - request:
+3 > PUT http://infra.efi-academy.com:18000/employees/659
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 25
+3 > Host: infra.efi-academy.com:18000
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Yaeko","age":41}
+
+10:22:27.476 [main] DEBUG com.intuit.karate - response time in milliseconds: 321
+3 < 200
+3 < date: Thu, 27 Nov 2025 09:22:27 GMT
+3 < server: uvicorn
+3 < content-length: 34
+3 < content-type: application/json
+{"name":"Yaeko","age":41,"id":659}
+
+10:22:27.486 [main] DEBUG com.intuit.karate - request:
+4 > GET http://infra.efi-academy.com:18000/employees/659
+4 > Host: infra.efi-academy.com:18000
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+4 > Accept-Encoding: gzip,deflate
+
+
+10:22:27.805 [main] DEBUG com.intuit.karate - response time in milliseconds: 318
+4 < 200
+4 < date: Thu, 27 Nov 2025 09:22:27 GMT
+4 < server: uvicorn
+4 < content-length: 34
+4 < content-type: application/json
+{"name":"Yaeko","age":41,"id":659}
+
+10:22:27.809 [main] DEBUG com.intuit.karate - request:
+5 > DELETE http://infra.efi-academy.com:18000/employees/659
+5 > Host: infra.efi-academy.com:18000
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+5 > Accept-Encoding: gzip,deflate
+
+
+10:22:28.091 [main] DEBUG com.intuit.karate - response time in milliseconds: 280
+5 < 200
+5 < date: Thu, 27 Nov 2025 09:22:28 GMT
+5 < server: uvicorn
+5 < content-length: 43
+5 < content-type: application/json
+{"message":"Employee deleted successfully"}
+
+10:22:28.095 [main] DEBUG com.intuit.karate - request:
+6 > GET http://infra.efi-academy.com:18000/employees/659
+6 > Host: infra.efi-academy.com:18000
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+6 > Accept-Encoding: gzip,deflate
+
+
+10:22:28.314 [main] DEBUG com.intuit.karate - response time in milliseconds: 217
+6 < 200
+6 < date: Thu, 27 Nov 2025 09:22:28 GMT
+6 < server: uvicorn
+6 < content-length: 34
+6 < content-type: application/json
+{"name":"Yaeko","age":41,"id":659}
+
+10:31:35.799 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:31:40.056 [main] INFO  com.intuit.karate - karate.env system property was: null 
+10:31:40.968 [main] INFO  com.intuit.karate - [print] Kevin 
+10:31:40.973 [main] INFO  com.intuit.karate - [print] 24 
+10:31:42.105 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18000/employees
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 25
+1 > Host: infra.efi-academy.com:18000
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Kevin","age":24}
+
+10:31:42.578 [main] DEBUG com.intuit.karate - response time in milliseconds: 465
+1 < 200
+1 < date: Thu, 27 Nov 2025 09:31:42 GMT
+1 < server: uvicorn
+1 < content-length: 34
+1 < content-type: application/json
+{"name":"Kevin","age":24,"id":662}
+
+10:31:42.607 [main] DEBUG com.intuit.karate - request:
+2 > GET http://infra.efi-academy.com:18000/employees/662
+2 > Host: infra.efi-academy.com:18000
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+
+
+10:31:42.892 [main] DEBUG com.intuit.karate - response time in milliseconds: 284
+2 < 200
+2 < date: Thu, 27 Nov 2025 09:31:42 GMT
+2 < server: uvicorn
+2 < content-length: 34
+2 < content-type: application/json
+{"name":"Kevin","age":24,"id":662}
+
+10:31:42.918 [main] INFO  com.intuit.karate - [print] Kevin 
+10:31:42.924 [main] INFO  com.intuit.karate - [print] 55 
+10:31:42.931 [main] DEBUG com.intuit.karate - request:
+3 > PUT http://infra.efi-academy.com:18000/employees/662
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 25
+3 > Host: infra.efi-academy.com:18000
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Kevin","age":55}
+
+10:31:43.154 [main] DEBUG com.intuit.karate - response time in milliseconds: 221
+3 < 200
+3 < date: Thu, 27 Nov 2025 09:31:43 GMT
+3 < server: uvicorn
+3 < content-length: 34
+3 < content-type: application/json
+{"name":"Kevin","age":55,"id":662}
+
+10:31:43.160 [main] DEBUG com.intuit.karate - request:
+4 > GET http://infra.efi-academy.com:18000/employees/662
+4 > Host: infra.efi-academy.com:18000
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+4 > Accept-Encoding: gzip,deflate
+
+
+10:31:43.398 [main] DEBUG com.intuit.karate - response time in milliseconds: 236
+4 < 200
+4 < date: Thu, 27 Nov 2025 09:31:43 GMT
+4 < server: uvicorn
+4 < content-length: 34
+4 < content-type: application/json
+{"name":"Kevin","age":55,"id":662}
+
+10:31:43.404 [main] DEBUG com.intuit.karate - request:
+5 > DELETE http://infra.efi-academy.com:18000/employees/662
+5 > Host: infra.efi-academy.com:18000
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+5 > Accept-Encoding: gzip,deflate
+
+
+10:31:43.682 [main] DEBUG com.intuit.karate - response time in milliseconds: 276
+5 < 200
+5 < date: Thu, 27 Nov 2025 09:31:43 GMT
+5 < server: uvicorn
+5 < content-length: 43
+5 < content-type: application/json
+{"message":"Employee deleted successfully"}
+
+10:31:43.686 [main] DEBUG com.intuit.karate - request:
+6 > GET http://infra.efi-academy.com:18000/employees/662
+6 > Host: infra.efi-academy.com:18000
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+6 > Accept-Encoding: gzip,deflate
+
+
+10:31:44.113 [main] DEBUG com.intuit.karate - response time in milliseconds: 426
+6 < 200
+6 < date: Thu, 27 Nov 2025 09:31:43 GMT
+6 < server: uvicorn
+6 < content-length: 34
+6 < content-type: application/json
+{"name":"Kevin","age":55,"id":662}
+
+11:07:56.633 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:08:03.446 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:08:04.796 [main] INFO  com.intuit.karate - [print] Hyo 
+11:08:04.805 [main] INFO  com.intuit.karate - [print] 54 
+11:08:06.499 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18000/employees
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 23
+1 > Host: infra.efi-academy.com:18000
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Hyo","age":54}
+
+11:08:07.094 [main] DEBUG com.intuit.karate - response time in milliseconds: 581
+1 < 200
+1 < date: Thu, 27 Nov 2025 10:08:07 GMT
+1 < server: uvicorn
+1 < content-length: 32
+1 < content-type: application/json
+{"name":"Hyo","age":54,"id":664}
+
+11:08:07.147 [main] DEBUG com.intuit.karate - request:
+2 > GET http://infra.efi-academy.com:18000/employees/664
+2 > Host: infra.efi-academy.com:18000
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+
+
+11:08:07.501 [main] DEBUG com.intuit.karate - response time in milliseconds: 352
+2 < 200
+2 < date: Thu, 27 Nov 2025 10:08:07 GMT
+2 < server: uvicorn
+2 < content-length: 32
+2 < content-type: application/json
+{"name":"Hyo","age":54,"id":664}
+
+11:08:07.528 [main] INFO  com.intuit.karate - [print] Hyo 
+11:08:07.531 [main] INFO  com.intuit.karate - [print] 27 
+11:08:07.540 [main] DEBUG com.intuit.karate - request:
+3 > PUT http://infra.efi-academy.com:18000/employees/664
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 23
+3 > Host: infra.efi-academy.com:18000
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Hyo","age":27}
+
+11:08:07.774 [main] DEBUG com.intuit.karate - response time in milliseconds: 231
+3 < 200
+3 < date: Thu, 27 Nov 2025 10:08:07 GMT
+3 < server: uvicorn
+3 < content-length: 32
+3 < content-type: application/json
+{"name":"Hyo","age":27,"id":664}
+
+11:08:07.782 [main] DEBUG com.intuit.karate - request:
+4 > GET http://infra.efi-academy.com:18000/employees/664
+4 > Host: infra.efi-academy.com:18000
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+4 > Accept-Encoding: gzip,deflate
+
+
+11:08:08.043 [main] DEBUG com.intuit.karate - response time in milliseconds: 259
+4 < 200
+4 < date: Thu, 27 Nov 2025 10:08:08 GMT
+4 < server: uvicorn
+4 < content-length: 32
+4 < content-type: application/json
+{"name":"Hyo","age":27,"id":664}
+
+11:08:08.050 [main] DEBUG com.intuit.karate - request:
+5 > DELETE http://infra.efi-academy.com:18000/employees/664
+5 > Host: infra.efi-academy.com:18000
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+5 > Accept-Encoding: gzip,deflate
+
+
+11:08:08.336 [main] DEBUG com.intuit.karate - response time in milliseconds: 283
+5 < 200
+5 < date: Thu, 27 Nov 2025 10:08:08 GMT
+5 < server: uvicorn
+5 < content-length: 43
+5 < content-type: application/json
+{"message":"Employee deleted successfully"}
+
+11:08:08.343 [main] DEBUG com.intuit.karate - request:
+6 > GET http://infra.efi-academy.com:18000/employees/664
+6 > Host: infra.efi-academy.com:18000
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+6 > Accept-Encoding: gzip,deflate
+
+
+11:08:08.597 [main] DEBUG com.intuit.karate - response time in milliseconds: 252
+6 < 200
+6 < date: Thu, 27 Nov 2025 10:08:08 GMT
+6 < server: uvicorn
+6 < content-length: 32
+6 < content-type: application/json
+{"name":"Hyo","age":27,"id":664}
+
+11:32:10.807 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:32:14.499 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:32:14.796 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:7
+* def gcc = Java.type('examples.Tools.GenerateCredentials')
+js failed:
+>>>>
+01: Java.type('examples.Tools.GenerateCredentials')
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: Access to host class examples.Tools.GenerateCredentials is not allowed or does not exist.
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:7
+11:34:00.106 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:34:05.575 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:34:05.952 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:7
+* def gcc = Java.type('examples.Tools.GenerateCredentials')
+js failed:
+>>>>
+01: Java.type('examples.Tools.GenerateCredentials')
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: Access to host class examples.Tools.GenerateCredentials is not allowed or does not exist.
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:7
+11:36:07.196 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:36:11.318 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:36:11.668 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:7
+* def gcc = Java.type('examples.Tools.GenCredent')
+js failed:
+>>>>
+01: Java.type('examples.Tools.GenCredent')
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: Access to host class examples.Tools.GenCredent is not allowed or does not exist.
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:7
+11:37:26.919 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:37:30.260 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:37:32.105 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18001/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 60
+1 > Host: infra.efi-academy.com:18001
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password1":"pwd","password2":"pwd"}
+
+11:37:32.743 [main] DEBUG com.intuit.karate - response time in milliseconds: 629
+1 < 200
+1 < date: Thu, 27 Nov 2025 10:37:32 GMT
+1 < server: uvicorn
+1 < content-length: 26
+1 < content-type: application/json
+{"message":"User created"}
+
+11:37:32.760 [main] DEBUG com.intuit.karate - request:
+2 > POST http://infra.efi-academy.com:18001/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 41
+2 > Host: infra.efi-academy.com:18001
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password":"pwd"}
+
+11:37:33.297 [main] DEBUG com.intuit.karate - response time in milliseconds: 535
+2 < 200
+2 < date: Thu, 27 Nov 2025 10:37:33 GMT
+2 < server: uvicorn
+2 < content-length: 170
+2 < content-type: application/json
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyMzk5NzN9.ceR23O8jjClXVT33tWl3pduvvAQFPUFRb-zROiD67Po","token_type":"bearer"}
+
+11:37:33.447 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:36
+* def fn = gco.generateFirstName()
+js failed:
+>>>>
+01: gco.generateFirstName()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (generateFirstName) on examples.Tools.GenCrident failed due to: Unknown identifier: generateFirstName
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:36
+11:44:07.312 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:44:11.306 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:44:11.547 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:10
+* def fn = gco.generateFirstName()
+js failed:
+>>>>
+01: gco.generateFirstName()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (generateFirstName) on examples.Tools.GenCrident failed due to: Unknown identifier: generateFirstName
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:10
+11:47:34.042 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:47:37.289 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:47:37.464 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:10
+* def fn = gco.generateFirstName()
+js failed:
+>>>>
+01: gco.generateFirstName()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (generateFirstName) on examples.Tools.GenCrident failed due to: Unknown identifier: generateFirstName
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:10
+11:49:08.590 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:49:12.167 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:49:12.982 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:12
+When request
+"""
+"username": user_name,
+"password1": pwd,
+"password2": pwd
+"""
+js failed:
+>>>>
+01: "username": user_name,
+02: "password1": pwd,
+03: "password2": pwd
+<<<<
+org.graalvm.polyglot.PolyglotException: SyntaxError: Unnamed:1:10 Expected ; but found :
+"username": user_name,
+          ^
+Unnamed:2:11 Expected ; but found :
+"password1": pwd,
+           ^
+Unnamed:3:11 Expected ; but found :
+"password2": pwd
+           ^
+
+- org.graalvm.polyglot.Context.eval(Context.java:428)
+- com.intuit.karate.graal.JsEngine.evalForValue(JsEngine.java:169)
+- com.intuit.karate.graal.JsEngine.eval(JsEngine.java:165)
+- com.intuit.karate.core.ScenarioEngine.evalJs(ScenarioEngine.java:1252)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2204)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2123)
+- com.intuit.karate.core.ScenarioEngine.request(ScenarioEngine.java:529)
+
+classpath:examples/crud_auth/crudAuth.feature:12
+11:51:33.528 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:51:37.228 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:51:37.895 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:12
+When request
+"""
+"username": "#(user_name)",
+"password1": "#(pwd)",
+"password2": "#(pwd)"
+"""
+js failed:
+>>>>
+01: "username": "#(user_name)",
+02: "password1": "#(pwd)",
+03: "password2": "#(pwd)"
+<<<<
+org.graalvm.polyglot.PolyglotException: SyntaxError: Unnamed:1:10 Expected ; but found :
+"username": "#(user_name)",
+          ^
+Unnamed:2:11 Expected ; but found :
+"password1": "#(pwd)",
+           ^
+Unnamed:3:11 Expected ; but found :
+"password2": "#(pwd)"
+           ^
+
+- org.graalvm.polyglot.Context.eval(Context.java:428)
+- com.intuit.karate.graal.JsEngine.evalForValue(JsEngine.java:169)
+- com.intuit.karate.graal.JsEngine.eval(JsEngine.java:165)
+- com.intuit.karate.core.ScenarioEngine.evalJs(ScenarioEngine.java:1252)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2204)
+- com.intuit.karate.core.ScenarioEngine.evalKarateExpression(ScenarioEngine.java:2123)
+- com.intuit.karate.core.ScenarioEngine.request(ScenarioEngine.java:529)
+
+classpath:examples/crud_auth/crudAuth.feature:12
+11:52:08.100 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:52:11.139 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:52:12.642 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18001/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 76
+1 > Host: infra.efi-academy.com:18001
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"username":"Terrence userZa","password1":"83s55o81","password2":"83s55o81"}
+
+11:52:13.312 [main] DEBUG com.intuit.karate - response time in milliseconds: 663
+1 < 200
+1 < date: Thu, 27 Nov 2025 10:52:13 GMT
+1 < server: uvicorn
+1 < content-length: 26
+1 < content-type: application/json
+{"message":"User created"}
+
+11:52:13.331 [main] DEBUG com.intuit.karate - request:
+2 > POST http://infra.efi-academy.com:18001/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 41
+2 > Host: infra.efi-academy.com:18001
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password":"pwd"}
+
+11:52:13.854 [main] DEBUG com.intuit.karate - response time in milliseconds: 521
+2 < 200
+2 < date: Thu, 27 Nov 2025 10:52:13 GMT
+2 < server: uvicorn
+2 < content-length: 170
+2 < content-type: application/json
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDA4NTR9.pkajHEK6fxaA-7CbnMMZSegQndjy7OTC-61UEaUKpBc","token_type":"bearer"}
+
+11:52:13.943 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:37
+* def fn = gco.generateFirstName()
+js failed:
+>>>>
+01: gco.generateFirstName()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (generateFirstName) on examples.Tools.GenCrident failed due to: Unknown identifier: generateFirstName
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:37
+11:53:34.240 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+11:53:37.269 [main] INFO  com.intuit.karate - karate.env system property was: null 
+11:53:38.700 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18001/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 78
+1 > Host: infra.efi-academy.com:18001
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"username":"Ismael userZa","password1":"xaaw2bzmwd","password2":"xaaw2bzmwd"}
+
+11:53:39.393 [main] DEBUG com.intuit.karate - response time in milliseconds: 688
+1 < 200
+1 < date: Thu, 27 Nov 2025 10:53:39 GMT
+1 < server: uvicorn
+1 < content-length: 26
+1 < content-type: application/json
+{"message":"User created"}
+
+11:53:39.417 [main] DEBUG com.intuit.karate - request:
+2 > POST http://infra.efi-academy.com:18001/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 41
+2 > Host: infra.efi-academy.com:18001
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password":"pwd"}
+
+11:53:39.908 [main] DEBUG com.intuit.karate - response time in milliseconds: 489
+2 < 200
+2 < date: Thu, 27 Nov 2025 10:53:39 GMT
+2 < server: uvicorn
+2 < content-length: 170
+2 < content-type: application/json
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDA5NDB9.NUxUdn8YsLwy-rBsWfYh5h57uSB4eOZiM4Fm0CWAS6Y","token_type":"bearer"}
+
+11:53:39.995 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:37
+* def fn = gco.generateUsername()
+js failed:
+>>>>
+01: gco.generateUsername()
+<<<<
+org.graalvm.polyglot.PolyglotException: TypeError: invokeMember (generateUsername) on examples.Tools.GenCrident failed due to: Arity error - expected: 1 actual: 0
+- <js>.:program(Unnamed:1)
+
+classpath:examples/crud_auth/crudAuth.feature:37
+12:05:42.806 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:05:46.191 [main] INFO  com.intuit.karate - karate.env system property was: null 
+12:05:47.638 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18001/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 77
+1 > Host: infra.efi-academy.com:18001
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"username":"Letha userZa","password1":"4rf5bgjykd","password2":"4rf5bgjykd"}
+
+12:05:48.274 [main] DEBUG com.intuit.karate - response time in milliseconds: 625
+1 < 200
+1 < date: Thu, 27 Nov 2025 11:05:48 GMT
+1 < server: uvicorn
+1 < content-length: 26
+1 < content-type: application/json
+{"message":"User created"}
+
+12:05:48.297 [main] DEBUG com.intuit.karate - request:
+2 > POST http://infra.efi-academy.com:18001/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 41
+2 > Host: infra.efi-academy.com:18001
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password":"pwd"}
+
+12:05:48.791 [main] DEBUG com.intuit.karate - response time in milliseconds: 492
+2 < 200
+2 < date: Thu, 27 Nov 2025 11:05:48 GMT
+2 < server: uvicorn
+2 < content-length: 170
+2 < content-type: application/json
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDE2Njl9.-x_bB7sVy8IyGkb8kLScE5gwxF8eG4Zu25RoU3PZVRA","token_type":"bearer"}
+
+12:05:49.308 [main] DEBUG com.intuit.karate - request:
+3 > POST http://infra.efi-academy.com:18001/employees
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 33
+3 > Host: infra.efi-academy.com:18001
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Refugio empZa","age":36}
+
+12:05:49.550 [main] DEBUG com.intuit.karate - response time in milliseconds: 239
+3 < 401
+3 < date: Thu, 27 Nov 2025 11:05:49 GMT
+3 < server: uvicorn
+3 < www-authenticate: Bearer
+3 < content-length: 30
+3 < content-type: application/json
+{"detail":"Not authenticated"}
+
+12:05:49.558 [main] ERROR com.intuit.karate - classpath:examples/crud_auth/crudAuth.feature:43
+Then status 200
+status code was: 401, expected: 200, response time in milliseconds: 239, url: http://infra.efi-academy.com:18001/employees, response: 
+{"detail":"Not authenticated"}
+classpath:examples/crud_auth/crudAuth.feature:43
+12:07:35.986 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:07:39.442 [main] INFO  com.intuit.karate - karate.env system property was: null 
+12:07:41.078 [main] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18001/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 80
+1 > Host: infra.efi-academy.com:18001
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"username":"Seth userZa","password1":"tx84hnqy2q7o","password2":"tx84hnqy2q7o"}
+
+12:07:41.798 [main] DEBUG com.intuit.karate - response time in milliseconds: 714
+1 < 200
+1 < date: Thu, 27 Nov 2025 11:07:41 GMT
+1 < server: uvicorn
+1 < content-length: 26
+1 < content-type: application/json
+{"message":"User created"}
+
+12:07:41.826 [main] DEBUG com.intuit.karate - request:
+2 > POST http://infra.efi-academy.com:18001/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 41
+2 > Host: infra.efi-academy.com:18001
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password":"pwd"}
+
+12:07:42.347 [main] DEBUG com.intuit.karate - response time in milliseconds: 520
+2 < 200
+2 < date: Thu, 27 Nov 2025 11:07:42 GMT
+2 < server: uvicorn
+2 < content-length: 170
+2 < content-type: application/json
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDE3ODN9.leKMy2SiFoNsPaQVN88G7TvM9_V4iLyfk-hGheUzv0c","token_type":"bearer"}
+
+12:07:42.597 [main] DEBUG com.intuit.karate - request:
+3 > POST http://infra.efi-academy.com:18001/employees
+3 > Authorization: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDE3ODN9.leKMy2SiFoNsPaQVN88G7TvM9_V4iLyfk-hGheUzv0c
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 34
+3 > Host: infra.efi-academy.com:18001
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Svetlana empZa","age":27}
+
+12:07:42.869 [main] DEBUG com.intuit.karate - response time in milliseconds: 270
+3 < 200
+3 < date: Thu, 27 Nov 2025 11:07:43 GMT
+3 < server: uvicorn
+3 < content-length: 43
+3 < content-type: application/json
+{"id":670,"name":"Svetlana empZa","age":27}
+
+12:32:29.217 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': -t=@rec
+12:32:31.995 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:32:32.006 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1764243151999
+12:32:32.019 [main] DEBUG com.intuit.karate.Suite - waiting for 3 features to complete
+12:32:35.744 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+12:32:37.342 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18001/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 87
+1 > Host: infra.efi-academy.com:18001
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"username":"Tristan userZa","password1":"b8bzvxqoiyvutk","password2":"b8bzvxqoiyvutk"}
+
+12:32:38.083 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 734
+1 < 200
+1 < date: Thu, 27 Nov 2025 11:32:37 GMT
+1 < server: uvicorn
+1 < content-length: 26
+1 < content-type: application/json
+{"message":"User created"}
+
+12:32:38.099 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > POST http://infra.efi-academy.com:18001/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 41
+2 > Host: infra.efi-academy.com:18001
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password":"pwd"}
+
+12:32:38.665 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 565
+2 < 200
+2 < date: Thu, 27 Nov 2025 11:32:38 GMT
+2 < server: uvicorn
+2 < content-length: 170
+2 < content-type: application/json
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDMyNzl9.fpUnL0nsFqzQRvnL9QcvVgIsXxcDyRM3EjkQjbQHlrE","token_type":"bearer"}
+
+12:32:38.826 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > POST http://infra.efi-academy.com:18001/employees
+3 > Authorization: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDMyNzl9.fpUnL0nsFqzQRvnL9QcvVgIsXxcDyRM3EjkQjbQHlrE
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 35
+3 > Host: infra.efi-academy.com:18001
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Adalberto empZa","age":35}
+
+12:32:39.068 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 240
+3 < 200
+3 < date: Thu, 27 Nov 2025 11:32:38 GMT
+3 < server: uvicorn
+3 < content-length: 44
+3 < content-type: application/json
+{"id":686,"name":"Adalberto empZa","age":35}
+
+12:32:40.830 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 3 (1 remaining) classpath:examples/crud_auth/crudAuth.feature
+12:35:02.617 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': '-t=@rec'
+12:35:05.567 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+12:35:05.576 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1764243305569
+12:35:05.591 [main] DEBUG com.intuit.karate.Suite - waiting for 3 features to complete
+12:35:09.738 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+12:35:12.640 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST http://infra.efi-academy.com:18001/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 85
+1 > Host: infra.efi-academy.com:18001
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+1 > Accept-Encoding: gzip,deflate
+{"username":"Siu userZa","password1":"8okpkbxd4vv0p9o","password2":"8okpkbxd4vv0p9o"}
+
+12:35:13.320 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 673
+1 < 200
+1 < date: Thu, 27 Nov 2025 11:35:13 GMT
+1 < server: uvicorn
+1 < content-length: 26
+1 < content-type: application/json
+{"message":"User created"}
+
+12:35:13.348 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > POST http://infra.efi-academy.com:18001/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Content-Length: 41
+2 > Host: infra.efi-academy.com:18001
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+2 > Accept-Encoding: gzip,deflate
+{"username":"user_name","password":"pwd"}
+
+12:35:13.861 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 511
+2 < 200
+2 < date: Thu, 27 Nov 2025 11:35:14 GMT
+2 < server: uvicorn
+2 < content-length: 170
+2 < content-type: application/json
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDM0MzR9.Lb0yVrhYT4QG297ODAQarU7zwjeyK2R1GXyfSp0qmS0","token_type":"bearer"}
+
+12:35:14.172 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+3 > POST http://infra.efi-academy.com:18001/employees
+3 > Authorization: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX25hbWUiLCJleHAiOjE3NjQyNDM0MzR9.Lb0yVrhYT4QG297ODAQarU7zwjeyK2R1GXyfSp0qmS0
+3 > Content-Type: application/json; charset=UTF-8
+3 > Content-Length: 31
+3 > Host: infra.efi-academy.com:18001
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.1)
+3 > Accept-Encoding: gzip,deflate
+{"name":"Jamie empZa","age":35}
+
+12:35:14.420 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 244
+3 < 200
+3 < date: Thu, 27 Nov 2025 11:35:14 GMT
+3 < server: uvicorn
+3 < content-length: 40
+3 < content-type: application/json
+{"id":688,"name":"Jamie empZa","age":35}
+
+12:35:16.926 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 3 (1 remaining) classpath:examples/crud_auth/crudAuth.feature
